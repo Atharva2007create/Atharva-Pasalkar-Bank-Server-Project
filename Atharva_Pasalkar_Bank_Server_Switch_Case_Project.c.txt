@@ -9,17 +9,18 @@ int main()
     
     if(withdraw<=balance && withdraw>0)
     {
-      printf("Transaction Successful");
+      printf("Transaction Successful \n");
     }
     else if(withdraw>balance)
     {
-      printf("Transaction failed.Insufficient balance");
+      printf("Transaction failed.Insufficient balance \n");
     }
     else
     {
-      printf("Invalid Input,Please insert valid Input for desired results");
+      printf("Invalid Input,Please insert valid Input for desired results \n");
     }
      return 0;
 }
+
 
 
