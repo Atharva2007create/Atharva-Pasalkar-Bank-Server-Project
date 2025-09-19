@@ -1,0 +1,24 @@
+#include <stdio.h>
+int main()
+{
+    int balance = 10000;
+    int withdraw;
+    printf("Enter Amount to be withdrawn");
+    scanf("%d" , &withdraw);
+    
+    
+    if(withdraw<=balance && withdraw>0)
+    {
+      printf("Transaction Successful");
+    }
+    else if(withdraw>balance)
+    {
+      printf("Transaction failed.Insufficient balance");
+    }
+    else
+    {
+      printf("Invalid Input,Please insert valid Input for desired results");
+    }
+     return 0;
+}ss
+
